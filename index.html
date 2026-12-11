@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Mobile Workplace Gym</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+/* Comment to try to force deployment 2026-08-12 1:38 am.  Queued past the 10-minute rule */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+/* Style the header */
+header {
+  background-color: #0c41ff;
+  margin: 0;
+  text-align: center;
+  font-size: 35px;
+  font-family: "Brush Script MT", "Arial Rounded MT Bold", ui-rounded, "Trebuchet MS", sans-serif;
+  font-weight: 900;
+  color: white;
+}
+
+h3, p {
+  margin: 0;
+  padding: 5px; 
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0px;
+  padding: 0px;
+  gap: 30px;
+}
+
+.container div {
+  flex-grow: auto;
+  flex-shrink: auto;
+  flex-basis: auto;
+  background-color: #ffffff;
+  margin: 0px;
+  padding: 0px;
+  font-size: 20px;
+}
+
+.min-width {
+  min-width: 355px;
+  padding: 10px;
+}
+
+.extra-padding {
+  /* top | right | bottom | left */
+  padding: 0 10px 0 0;
+}
+	
+/* 1. Flex container alignment */
+.flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* 2. Card sizing within the flex layout */
+.video-card {
+  flex: 1; /* Allows the card to grow and shrink */
+  min-width: 350px; /* Prevents the video from getting too small */
+  max-width: 800px; /* Prevents the video from getting too large */
+}
+
+/* 3. Modern aspect ratio scaling */
+.video-card iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9; /* Automatically calculates correct height */
+  border: none;
+}
+
+.medium-label {
+ display: inline-block; /* Allows the width property to apply */
+  width:  140px;
+}
+
+.wide-label {
+ display: inline-block; /* Allows the width property to apply */
+  width:  220px;
+}
+
+/* From https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/button Try it */
+.styled {
+  display: block;
+  margin: 5px auto;
+  border: 0;
+  line-height: 2.5;
+  padding: 0 20px;
+  font-size: 1rem;
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 1px black;
+  border-radius: 10px;
+  background-color: #0c41ff;
+  background-image: linear-gradient(
+    to top left,
+    rgb(0 0 0 / 0.2),
+    rgb(0 0 0 / 0.2) 30%,
+    transparent
+  );
+  box-shadow:
+    inset 2px 2px 3px rgb(255 255 255 / 0.6),
+    inset -2px -2px 3px rgb(0 0 0 / 0.6);
+}
+
+.styled:hover {
+  background-color: #7bc143;
+}
+
+.styled:active {
+  box-shadow:
+    inset -2px -2px 3px rgb(255 255 255 / 0.6),
+    inset 2px 2px 3px rgb(0 0 0 / 0.6);
+}
+
+.readmore {
+  background-color: #0c41ff;
+  color: #ffffff;
+  margin: 0;
+  font-size: 20px;
+}
+
+.readmore a {
+  color: #ffffff;
+}
+
+/* Style the footer */
+footer {
+  background-color: #00ccff;
+  padding: 5px;
+  text-align: center;
+}
+
+/* Responsive layout - makes the menu and the content (inside the section) sit on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  .column {
+    -webkit-flex-direction: column;
+    flex-direction: column;
+	flex-basis: 100%; /* Makes each column take up the full width, stacking them */
+  }
+}
+</style>
+</head>
+<body>
+
+<header class="min-width">
+<!--<h1>Mobile Neighborhood Gym</h1>-->
+<img
+  src="MobileNeighborhoodGymWebLogo.png"
+  alt="Mobile Neighborhood Gym Logo"
+  width="800"
+  height="48" />
+</header>
+<div class="container">
+  <div class="min-width">
+    <ul>
+	  <li>Instead of trying to find time to go to the gym, the gym comes to you.</li>
+      <li>Improve your strength, health, brain, and mood!  Reduce stress.</li>
+      <li>Get more toned and lean!</li>
+      <li>One set of fifteen to twenty repetitions on three strength-training resistance machines can be performed in two to five minutes.</li>
+	  <li>$10 per workout, no contract</li>
+    </ul>
+	<p><a href="#request-form">Request a mobile gym to come to your neighborhood block</a></p>
+	<br />
+	<p><a href="#more-details">See More Details</a></p>
+  </div>
+  <div class="flex-container">
+    <div class="video-card">
+      <h3>How to use our strength-training machines</h3>
+      <iframe width="464" height="824" src="https://www.youtube.com/embed/N8J86Ii9w9k" title="How to Use 3 Keiser® Machines" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+	</div>
+  </div>
+  <div class="min-width">
+    <h3 id="request-form">Request a mobile gym come to your neighborhood block</h3>
+	  <form action="https://formsubmit.co/jpgoodrich@msn.com" method="POST">
+        <label class="medium-label" for="urname">Your name:</label>
+        <input type="text" id="urname" name="urname" style="width: 300px;" required><br />
+        <label class="medium-label" for="urphone">Phone #:</label>
+        <input type="tel" id="urphone" name="urphone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required /><br />
+		<label class="medium-label" for="emailAddress">Email Address:</label>
+		<input type="email" id="emailAddress" name="emailAddress" /><br />
+		<label for="count">How many adults at your address are interested?</label>
+		<input type="number" id="count" name="count" style="width: 50px;" min="1" required /><br /><br />
+		<p>Is a Homeowners Association (HOA) or similar permission needed for services to visit your neighborhood?</p>
+		<input type="radio" id="yes" name="authorized" value="Yes" required>
+        <label for="yes">Yes</label>
+        <input type="radio" id="no" name="authorized" value="No">
+        <label for="No">No</label><br />
+		<label class="wide-label" for="aname">HOA contact's name:</label>
+		<input type="text" id="aname" name="aname" style="width: 300px;"><br />
+        <label class="wide-label" for="aphone">HOA contact's Phone #:</label>
+        <input type="tel" id="aphone" name="aphone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" /><br /><br />
+		<p>The wider range of days and times increases the ability for us to get to you.</p>
+		<p>What days of the week can you possibly fit this in?</p>
+		 <input type="checkbox" id="mon" name="mon" value="Mon">
+         <label for="mon">Mon</label>
+         <input type="checkbox" id="tue" name="tue" value="Tues">
+         <label for="tue">Tue</label>
+         <input type="checkbox" id="wed" name="wed" value="Wed">
+         <label for="wed">Wed</label>
+		 <input type="checkbox" id="thu" name="thu" value="Thu">
+         <label for="thu">Thu</label>
+         <input type="checkbox" id="fri" name="fri" value="Fri">
+         <label for="fri">Fri</label>
+         <input type="checkbox" id="sat" name="sat" value="Sat">
+         <label for="sat">Sat</label>
+		 <input type="checkbox" id="sun" name="sun" value="Sun">
+         <label for="sun">Sun</label><br />
+		 <label class="wide-label" for="times">Possible times of day:</label>
+        <input type="text" id="times" name="times" style="width: 300px;">
+		<p>Encourage your neighbors to submit a request too!</p>
+		<button class="favorite styled" type="submit">Submit</button>
+      </form> 
+  </div>
+</div>
+<div class="readmore min-width">
+  <h3 id="more-details">More Details</h3>
+  <ul>
+    <li>After a full and possibly stressful workday, it can be difficult to find the time to go to the gym.  Especially if there are children to take to sports or other after-school activities, provide dinner for, make sure homework is done, remind to shower, and have in bed in time for a good night’s rest.  A gym that comes to you for a quick workout can help resolve this issue.</li>
+	<li>A recent study showed that resistance training was the most effective at boosting memory and attention, compared to aerobic exercise, high-intensity intervals, and mind–body practices like Tai Chi and yoga.  Resistance training has also been proven to be a great mood booster.<a href="#1"><sup>1</sup></a></li>
+    <li>Strength training twice a week dramatically reduces anxiety and stress.<a href="#2"><sup>2</sup></a></li>
+    <li>Three strength-training resistance machines work most major muscles in a short, simple workout routine:
+	  <ul>
+	    <li>The Keiser<sup>&reg;</sup> Leg Press:&nbsp;&nbsp;quadriceps, glutes, calves<a href="#3"><sup>3</sup></a></li>
+	    <li>The Keiser<sup>&reg;</sup> Chest Press:&nbsp;&nbsp;pectorals, anterior deltoids, triceps<a href="#4"><sup>4</sup></a></li>
+	    <li>The Keiser<sup>&reg;</sup> Upper Back:</a>&nbsp;&nbsp;latissimus dorsi, posterior deltoids, biceps<a href="#5"><sup>5</sup></a></li>
+	  </ul>
+	</li>
+	<li>Keiser<sup>&reg;</sup> pneumatic (compressed air) resistance machines build strength with less stress on joints and connective tissue than the shock loading of mass, inertia, and momentum from selectorized weight stack machines or traditional dumbells, barbells, and plates.<a href="#6"><sup>6</sup></a></li>
+	<li>Performing three different exercises back-to-back with minimal (e.g., 10 seconds or less) or no rest keeps the heart rate elevated, significantly increasing caloric expenditure.  This also improves muscular endurance and cardiovascular performance.<a href="#7"><sup>7</sup></a></li>
+    <li>One set of fifteen to twenty repetitions on three machines with minimal or no rest between means the entire workout can be performed in two to five minutes.</li>
+    <li>Spending one to two hours at the gym three or four days a week may be beneficial for training for competition in bodybuilding, powerlifting, or some sports, but most people do not need to put in that much effort to be more toned and lean.</li>
+	<li>Only one set of fifteen to twenty repetitions are needed to build a more lean, toned physique.<a href="#8"><sup>8</sup></a></li>
+	<li>Two workouts per week are enough to gain benefits and prevent burnout and injury.<a href="#9"><sup>9</sup></a></li>
+	<li>Progress towards a more lean body composition is contingent on NOT increasing total daily consumption of calories while participating in this program.</li>
+	<li>Progress on toning muscle is dependent on consistency and maintaining a somewhat challenging intensity over time.</li>
+	<li>This program is intended for participants to start off slow and increase intensity after a few consecutive workouts, rather than trying to work hard to get fit sooner than possible, and becoming too sore and/or burned out to continue.</li>
+	<li>Resistance training may assist prevention and management of type 2 diabetes, enhance cardiovascular health, promote bone development, be effective for reducing low back pain and easing discomfort associated with arthritis and fibromyalgia, and reverse specific aging factors in skeletal muscle.<a href="#10"><sup>10</sup></a></li>
+	<li>Strength training can also benefit older adults by maintaining muscle mass, preventing frailty and improving mobility and independence.<a href="#11"><sup>11</sup></a></li>
+	<li>Even people performing tasks that involve lifting, pushing, or pulling weight for their job may benefit from this service by strengthening muscles to perform their job better and with less risk of injury.</li>
+  </ul>
+  <br />
+  <!-- Scribbr Citation Generator was used to cite webpages https://www.scribbr.com/citation/generator/folders/7BD9hlDWNNErmlGaBlDAt0/lists/3Io8WFhEc6lCPMebWZJS2c/, 
+	along with https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/cite -->
+  <h4>References</h4>
+  <ol>
+    <li id="1">McMillan, M. (n.d.). <cite><a target="_blank" href="https://www.outsideonline.com/health/training-performance/strength-training-benefits-seniors/">Strength training boosts brain health, according to new study.</a></cite> Outside.</li>
+    <li id="2">HADEN, J. (2022, May 13). <cite><a target="_blank" href="https://www.inc.com/jeff-haden/science-says-strength-training-twice-a-week-dramatically-reduces-anxiety-stress.html">Science Says Strength Training Twice a Week Dramatically Reduces Anxiety and Stress.</a></cite> www.inc.com.</li>
+    <li id="3">Keiser Corporation. (n.d.). <cite><a target="_blank" href="https://www.keiser.com/fitness-equipment/strength-training/a300-leg-press">A300 Leg Press | Strength Training | Keiser.</a></cite> Keiser.</li>
+	<li id="4">Keiser Corporation. (n.d.-a). <cite><a target="_blank" href="https://www.keiser.com/fitness-equipment/strength-training/a300-biaxial-chest-press">A300 Biaxial Chest Press | Strength Training | Keiser.</a></cite> Keiser.</li>
+	<li id="5">Keiser Corporation. (n.d.-c). <cite><a target="_blank" href="https://www.keiser.com/fitness-equipment/strength-training/a300-upper-back-model-2021">A300 Upper Back | Strength Training | Keiser.</a></cite> Keiser.</li>
+	<li id="6">Keiser Corporation. (n.d.). <cite><a target="_blank" href="https://resources.keiser.com/keiser-resistance-technology-train-strength-speed-power">Keiser Resistance Technology | Train Strength, Speed & Power.</a></cite> Keiser.</li>
+	<li id="7">Satzuma-Creative. (2024, February 6). <cite><a target="_blank" href="https://www.energise.fit/tri-set-strength-training/">Tri-set strength training.</a></cite> Energise Fitness.</li>
+	<li id="8">Schoenfeld, Brad, 2003, pp. 48-49.  <cite>Look Great At Any Age.</cite>  Prentice Hall Press.</li>
+	<li id="9">Rock Solid Fitness. (2024, July 5). <cite><a target="_blank" href="https://www.rocksolidfitnessfl.com/twice-a-week-strength-training/">Twice a Week is Enough: The Research Behind Optimal Strength Training Frequency</a></cite> Rock Solid Fitness.</li>
+	<li id="10">L Westcott, W. (2012, August 11).  <cite><a target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/22777332/">Resistance training is medicine: effects of strength training on health.</a></cite> PubMed.</li>
+	<li id="11">National Institute on Aging. (2022, September 22).  <cite><a target="_blank" href="https://www.nia.nih.gov/news/how-can-strength-training-build-healthier-bodies-we-age">How can strength training build healthier bodies as we age?</a></cite> National Institute on Aging.</li>
+  </ol>
+</div>
+
+<footer class="min-width">
+  <small>
+    Copyright © 2026 Mobile Neighborhood Gym. All Rights Reserved.
+  </small>
+</footer>
+
+</body>
+</html>
