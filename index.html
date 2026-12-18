@@ -181,12 +181,15 @@ footer {
   </div>
   <div class="min-width">
     <h3 id="request-form">Request a mobile gym come to your neighborhood block</h3>
+	<p>We will not sell or use your information for any purpose unrelated to Mobile Neighborhood Gym.</p> 
 	  <form action="https://formsubmit.co/5f01f225e073b6f7f7a9b74c00b76031" method="POST">
         <label class="medium-label" for="urname">Your name:</label>
         <input type="text" id="urname" name="urname" style="width: 300px;" required><br />
+		<label class="medium-label" for="address">Street address:</label>
+        <input type="text" id="address" name="address" style="width: 300px;" required><br />
         <label class="medium-label" for="urphone">Phone #:</label>
-        <input type="tel" id="urphone" name="urphone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required /><br />
-		<label class="medium-label" for="emailAddress">Email Address:</label>
+        <input type="tel" id="urphone" name="urphone" style="width: 80px;" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required /><br />
+		<label class="medium-label" for="emailAddress">Email address:</label>
 		<input type="email" id="emailAddress" name="emailAddress" /><br />
 		<label for="count">How many adults at your address are interested?</label>
 		<input type="number" id="count" name="count" style="width: 50px;" min="1" required /><br /><br />
@@ -197,9 +200,9 @@ footer {
         <label for="No">No</label><br />
 		<label class="wide-label" for="aname">HOA contact's name:</label>
 		<input type="text" id="aname" name="aname" style="width: 300px;"><br />
-        <label class="wide-label" for="aphone">HOA contact's Phone #:</label>
-        <input type="tel" id="aphone" name="aphone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" /><br /><br />
-		<p>The wider range of days and times increases the ability for us to get to you.</p>
+        <label class="wide-label" for="aphone">HOA contact's phone #:</label>
+        <input type="tel" id="aphone" name="aphone" style="width: 80px;" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" /><br /><br />
+		<p>A wider range of days and times increases the ability for us to get to you.</p>
 		<p>What days of the week can you possibly fit this in?</p>
 		 <input type="checkbox" id="mon" name="mon" value="Mon">
          <label for="mon">Mon</label>
