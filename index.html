@@ -33,7 +33,7 @@ h3, p {
   display: flex;
   flex-wrap: wrap;
   margin: 0px;
-  padding: 0px;
+  padding: 0 0 0 5px; /* top right bottom left */
   gap: 30px;
 }
 
@@ -179,13 +179,13 @@ footer {
    <div class="min-width">
     <h3 id="request-form">Request a mobile gym come to your neighborhood block</h3>
     <p>We will not sell or use your information for any purpose unrelated to Mobile Neighborhood Gym.</p> 
-	<form action="https://formsubmit.co/5f01f225e073b6f7f7a9b74c00b76031" method="POST">
+	<form action="https://submit-form.com/yUFOlDIXR">
      <label class="medium-label" for="urname">Your name:</label>
      <input type="text" id="urname" name="urname" style="width: 300px;" required><br />
 	 <label class="medium-label" for="address">Street address:</label>
      <input type="text" id="address" name="address" style="width: 300px;" required><br />
      <label class="medium-label" for="urphone">Phone #:</label>
-     <input type="tel" id="urphone" name="urphone" style="width: 80px;" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" required /><br />
+     <input type="tel" id="urphone" name="urphone" style="width: 80px;" pattern="[0-9]{3}[0-9]{3}[0-9]{4}" placeholder="1234567890" required /><br />
 	 <p>A wider range of days and times increases the ability for us to get to you.</p>
 	 <p>What days of the week can you possibly fit this in?</p>
 	 <input type="checkbox" id="mon" name="mon" value="Mon">
@@ -207,6 +207,11 @@ footer {
 	 <p>Encourage your neighbors to submit a request too!</p>
 	 <button class="favorite styled" type="submit">Submit</button>
     </form>
+	<p>Interested, but not ready to schedule? Tell us what would make it easier—or what stopped you.</p>
+	<address>
+     <a href="mailto:contact@mobileneighborhoodgym.com">contact@mobileneighborhoodgym.com</a><br />
+     <a href="tel:+18446625496">+1 (844) 662-5496</a>
+    </address>
    </div>
   </div>
     <div>
